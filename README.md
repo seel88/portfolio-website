@@ -54,6 +54,10 @@ npm run build   # make the final files in dist/
 | `fix/`     | Bug fixes                         |
 | `chore/`   | Setup, dependencies and clean-up  |
 
+## After a merge
+
+Cloudflare Pages builds `main` and updates the live site. The code is also copied to the public repository [portfolio-website](https://github.com/seel88/portfolio-website), after `scripts/check-private.sh` has looked for phone numbers and keys.
+
 ## Privacy
 
 Do not commit phone numbers, home addresses or `.env` files.

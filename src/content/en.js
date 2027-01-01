@@ -28,10 +28,10 @@ export default {
     email: 'Email me',
     toolsHint: 'Pick an icon to see where I used it.',
     tools: {
-      react: { name: 'React', use: 'The MEBCO operator, team leader and supervisor screens, and this site.' },
-      vite: { name: 'Vite', use: 'Runs and builds the MEBCO front end and this site.' },
-      tailwind: { name: 'Tailwind CSS', use: 'Styles the MEBCO screens and this site.' },
-      javascript: { name: 'JavaScript', use: 'The code behind the MEBCO screens and this site.' },
+      react: { name: 'React', use: 'The MEBCO operator, team leader and supervisor screens, and my portfolio.' },
+      vite: { name: 'Vite', use: 'Runs and builds the MEBCO front end and my portfolio.' },
+      tailwind: { name: 'Tailwind CSS', use: 'Styles the MEBCO screens and my portfolio.' },
+      javascript: { name: 'JavaScript', use: 'The code behind the MEBCO screens and my portfolio.' },
       csharp: { name: 'C#', use: 'The MEBCO back end, including the service that groups similar downtime causes.' },
       api: { name: 'ASP.NET Core Web API', use: 'About 50 endpoints for the MEBCO system. I wrote most of them.' },
       sql: { name: 'SQL Server', use: 'A 23-table database for MEBCO that I designed with my teammate.' },
@@ -85,7 +85,7 @@ export default {
       code: 'See the group code on GitHub',
     },
     portfolio: {
-      title: 'This portfolio',
+      title: 'Portfolio',
       summary:
         'A single page in English and Arabic, with a right-to-left layout for Arabic and a light and a dark theme. All the text sits in one file per language, so new projects are easy to add.',
       stack: 'React, Vite, Tailwind CSS',
