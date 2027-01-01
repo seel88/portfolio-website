@@ -1,0 +1,23 @@
+# Dependencies and build output
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Private documents
+*[Rr]esume*.pdf
+# The public copy, which has no phone number
+!public/Aseel_Bawazir_Resume.pdf
+
+# Logs, editors and OS files
+*.log
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
