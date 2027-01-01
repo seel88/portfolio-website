@@ -5,7 +5,10 @@ import { compassCode, portfolioCode, registryCode } from '../content/links.js'
 function SmallProject({ project, code }) {
   return (
     <div className="scroll-rise grid gap-4 border-t border-line py-14 md:grid-cols-[1fr_1.4fr] md:gap-16">
-      <h3 className="text-2xl">{project.title}</h3>
+      <div>
+        <h3 className="text-2xl">{project.title}</h3>
+        {project.note && <p className="mt-1 text-sm text-muted">{project.note}</p>}
+      </div>
       <div>
         <p className="max-w-[62ch] text-lg">{project.summary}</p>
         <p className="mt-3 text-muted">{project.stack}</p>

@@ -86,6 +86,7 @@ export default {
     },
     portfolio: {
       title: 'Portfolio',
+      note: 'This site',
       summary:
         'A single page in English and Arabic, with a right-to-left layout for Arabic and a light and a dark theme. All the text sits in one file per language, so new projects are easy to add.',
       stack: 'React, Vite, Tailwind CSS',
